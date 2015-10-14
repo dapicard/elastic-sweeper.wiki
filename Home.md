@@ -1,5 +1,3 @@
-Welcome to the elastic-curator wiki!
-
 # Get Started
 Download an elastic-curator distribution zip from ...
 

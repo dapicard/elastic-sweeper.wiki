@@ -20,6 +20,7 @@ By default, the curator will look upon indices named <code>logstash-%{+YYYY.MM.d
 elastic-curator can work with ElasticSearch by two ways : 
 - by starting a client node
 - by using the Transport API
+
 The client node configuration is the standard one, as it is described in the ElasticSearch documentation. The elasticsearch.yml used to configure the client node is located on <code>elastic-curator/conf/elasticsearch.yml</code>.
 
 ### Transport client

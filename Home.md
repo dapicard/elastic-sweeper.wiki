@@ -79,6 +79,6 @@ You can configure some path using VM arguments :
 elastic-curator doesn't come itself with Linux services script, but it provides the curator.sh script that can be used by services scripts as well. You can configure some path used by curator.sh :
 - `$CURATORDIR` : the elastic-curator base directory (containing `bin/` and `lib/` directories)
 - `$CONFDIR` : the directory where the configuration files are stored (`elasticsearch.yml`, `curator.yml` and `log4j2.xml`)
-- `LOGDIR` : the logs output directory.
+- `$LOGDIR` : the logs output directory.
 
 This script has no arguments.

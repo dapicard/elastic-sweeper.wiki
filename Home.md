@@ -27,8 +27,8 @@ The Transport client configuration uses the elasticsearch.yml file located on <c
 
 <code>
 ########################### Transport Configuration ###########################
-# Custom elastic-curator configuration to use Transport instead of Node client API
-# transport.client.initial_nodes: ["localhost:9301"]
+#### Custom elastic-curator configuration to use Transport instead of Node client API
+#### transport.client.initial_nodes: ["localhost:9301"]
 </code>
 ## Curator configuration
 ## Logging configuration

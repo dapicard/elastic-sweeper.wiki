@@ -30,7 +30,31 @@ The Transport client configuration uses the elasticsearch.yml file located on <c
     # Custom elastic-curator configuration to use Transport instead of Node client API
     # transport.client.initial_nodes: ["localhost:9301"]
 
+If the `transport.client.initial_nodes` key exists on the configuration file, elastic-curator will configure a Transport client and it will communicate with the cluster using one of the given nodes. If the key doesn't exist, then elastic-curator will join the cluster as a no-data node using the standard ElasticSearch configuration.
+
+The pros and cons of Transport/Node client can be found here : [Transport client versus node client](https://www.elastic.co/guide/en/elasticsearch/guide/current/_transport_client_versus_node_client.html?q=configure%20client%20node)
+
 ## Curator configuration
+The curator configuration is a list of indices pattern to close and delete if they are too old. The configuration file can be found at `elastic-curator/conf/curator.yml`. A typical configuration is :
+
+    {
+      curator: [
+        {
+        name: Test 1,
+        pattern: "logstash-%{+YYYY.MM.dd}",
+        close: 30 days,
+        delete: 60 days
+        },
+      ],
+      initialDelay: 5 minutes,
+      repeatDelay: 10 minutes
+    }
+
+- The `curator` key contains a list of indice patterns to close/delete.
+- The `initialDelay` key indicates how many time the curator must wait before launching the first cleanup process.
+- The `repeatDelay` key indicates how many time the curator must wait between the end of a cleanup process and the startup of the next one.
+
+All periods can be set using the [joda time word-based period formatter](http://www.joda.org/joda-time/apidocs/org/joda/time/format/PeriodFormat.html#wordBased(java.util.Locale)) with the english locale.
 ## Logging configuration
 
 # Services

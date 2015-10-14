@@ -25,11 +25,10 @@ The client node configuration is the standard one, as it is described in the Ela
 ### Transport client
 The Transport client configuration uses the elasticsearch.yml file located on <code>elastic-curator/conf/elasticsearch.yml</code> ; but it requires some custom keys to configure the Transport endpoints to use :
 
-<code>
-\########################### Transport Configuration ###########################
-\# Custom elastic-curator configuration to use Transport instead of Node client API
-\# transport.client.initial_nodes: ["localhost:9301"]
-</code>
+    ########################### Transport Configuration ###########################
+    # Custom elastic-curator configuration to use Transport instead of Node client API
+    # transport.client.initial_nodes: ["localhost:9301"]
+
 ## Curator configuration
 ## Logging configuration
 

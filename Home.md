@@ -21,6 +21,7 @@ elastic-curator can work with ElasticSearch by two ways :
 - by starting a client node
 - by using the Transport API
 The client node configuration is the standard one, as it is described in the ElasticSearch documentation. The elasticsearch.yml used to configure the client node is located on <code>elastic-curator/conf/elasticsearch.yml</code>.
+
 ### Transport client
 The Transport client configuration uses the elasticsearch.yml file located on <code>elastic-curator/conf/elasticsearch.yml</code> ; but it requires some custom keys to configure the Transport endpoints to use :
 

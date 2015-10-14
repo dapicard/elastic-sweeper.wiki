@@ -54,7 +54,13 @@ The curator configuration is a list of indices pattern to close and delete if th
 - The `initialDelay` key indicates how many time the curator must wait before launching the first cleanup process.
 - The `repeatDelay` key indicates how many time the curator must wait between the end of a cleanup process and the startup of the next one.
 
-All periods can be set using the [joda time word-based period formatter](http://www.joda.org/joda-time/apidocs/org/joda/time/format/PeriodFormat.html#wordBased(java.util.Locale)) with the english locale.
+The `curator` element must contains these informations :
+- The `name` key defines the name of the curator, which will be used in the logs
+- The `pattern` is a [Logstash indice pattern](https://www.elastic.co/guide/en/logstash/current/plugins-outputs-elasticsearch.html#plugins-outputs-elasticsearch-index) describing the indice names to match when the curator look upon indices on the cluster. This pattern must match a day-based or a hour-based indice name.
+- The `close` key defines the retention delay before closing a matching indice name.
+- The `delete` key defines the retention delay before deleting a matching indice name.
+
+All periods/delays can be set using the [joda time word-based period formatter](http://www.joda.org/joda-time/apidocs/org/joda/time/format/PeriodFormat.html#wordBased(java.util.Locale)) with the english locale.
 ## Logging configuration
 
 # Services

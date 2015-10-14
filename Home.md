@@ -62,7 +62,25 @@ The `curator` element must contains these informations :
 
 All periods/delays can be set using the [joda time word-based period formatter](http://www.joda.org/joda-time/apidocs/org/joda/time/format/PeriodFormat.html#wordBased(java.util.Locale)) with the english locale.
 ## Logging configuration
-
+The logging implentation is Log4j2. You can configure it using the file `elastic-curator/conf/log4j2.xml`. Please refer to the [Log4j2 documentation](http://logging.apache.org/log4j/2.x/) for more information.
 # Services
+elastic-curator comes with scripts and utilities allowing it to be installed as a service.
 ## Windows
+To install elastic-curator as a Windows service :
+- launch `elastic-curator/service-install.bat`. This will install a service named `ESCurator`.
+- launch `elastic-curator/service-manager.bat` to edit the configuration of the service.
+- launch `elastic-curator/service-remove.bat` to remove the service named `ESCurator`.
+
+You can configure some path using VM arguments :
+- The elastic-curator configuration file path can be configured by defining the `-Dcurator.configurationFile` VM argument. This argument take an URL, like `file:///C:/es-curator/curator.yml`.
+- The ElasticSearch configuration file path can be configured by defining the `-Dcurator.elasticsearchFile` VM argument. This argument take an URL, like `file:///C:/es-curator/elasticsearch.yml`.
+- The Log4j2 configuration file path can be configured by defining the `-Dlog4j.configurationFile` VM argument, as it is described in the Log4j2 documentation.
+- The logs path (not the logs configuration) can be configured by defining the `-DlogPath` VM argument, as it is explained in the Log4j2 documentation.
+
 ## Linux
+elastic-curator doesn't come itself with Linux services script, but it provides the curator.sh script that can be used by services scripts as well. You can configure some path used by curator.sh :
+- `$CURATORDIR` : the elastic-curator base directory (containing `bin/` and `lib/` directories)
+- `$CONFDIR` : the directory where the configuration files are stored (`elasticsearch.yml`, `curator.yml` and `log4j2.xml`)
+- `LOGDIR` : the logs output directory.
+
+This script has no arguments.

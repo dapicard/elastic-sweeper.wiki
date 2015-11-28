@@ -1,5 +1,19 @@
+# Choose a version
+
+Elastic-curator version number is the concatenation of the ElasticSearch version number and the curator version. So the 0.1 version of the curator, packaged for ElasticSearch 1.7 is 1.7.0.1.
+Currently, the following ElasticSearch version are supported, and every enhancements/fixes pushed on master are applied to other branches.
+
+| Elasticsearch version | elastic-curator branch | elastic-curator latest release |
+|-----------------------|------------------------|--------------------------------|
+| 1.5                   | 1.5.x                  | 1.5.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.5.0.1/elasticsearch-curator-1.5.0.1-distribution.zip)             |
+| 1.6                   | 1.6.x                  | 1.6.0.1 - download             |
+| 1.7                   | 1.7.x                  | 1.7.0.1 - download             |
+| 2.0                   | 2.0.x                  | 2.0.0.1 - download             |
+| 2.1                   | 2.1.x                  | 2.1.0.1 - download             |
+| master                | master                 | -                              |
+
 # Get Started
-Download an elastic-curator distribution zip from ...
+Download an elastic-curator distribution zip from the previous links
 
 
 Unzip it.

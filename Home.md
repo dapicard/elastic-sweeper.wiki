@@ -5,10 +5,10 @@ Currently, the following ElasticSearch version are supported, and every enhancem
 
 | Elasticsearch version | elastic-curator branch | elastic-curator latest release |
 |-----------------------|------------------------|--------------------------------|
-| 1.5                   | 1.5.x                  | 1.5.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.5.0.1/elasticsearch-curator-1.5.0.1-distribution.zip)             |
-| 1.6                   | 1.6.x                  | 1.6.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.6.0.1/elasticsearch-curator-1.6.0.1-distribution.zip)             |
-| 1.7                   | 1.7.x                  | 1.7.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.7.0.1/elasticsearch-curator-1.7.0.1-distribution.zip)             |
-| 2.0                   | 2.0.x                  | 2.0.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/2.0.0.1/elasticsearch-curator-2.0.0.1-distribution.zip)             |
+| 1.5                   | es15                   | 1.5.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.5.0.1/elasticsearch-curator-1.5.0.1-distribution.zip)             |
+| 1.6                   | es16                   | 1.6.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.6.0.1/elasticsearch-curator-1.6.0.1-distribution.zip)             |
+| 1.7                   | es17                   | 1.7.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/1.7.0.1/elasticsearch-curator-1.7.0.1-distribution.zip)             |
+| 2.0                   | es20                   | 2.0.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/2.0.0.1/elasticsearch-curator-2.0.0.1-distribution.zip)             |
 | 2.1                   | master                 | 2.1.0.1 - [download](http://search.maven.org/remotecontent?filepath=com/github/dapicard/elasticsearch/curator/elasticsearch-curator/2.1.0.1/elasticsearch-curator-2.1.0.1-distribution.zip)             |
 
 # Get Started
